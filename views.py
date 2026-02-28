@@ -23,7 +23,7 @@ def index():
                     os.remove(f"./upload/{os.listdir('./upload')[0]}")
                 except:
                     pass
-                os.mkdir('upload', exist_ok=True)
+                os.makedirs("./upload", exist_ok=True)
                 file.save(os.path.join('upload', filename))
 
                 return redirect(url_for('lista'))
