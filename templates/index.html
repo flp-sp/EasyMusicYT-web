@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyMusicYT</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/index.css')}}">
+    <link rel="icon", href="{{url_for('static', filename='imgs/logo.png')}}">
+</head>
+<body>
+    <div id="logo">
+        <img src="{{url_for('static', filename='imgs/logo.png')}}">
+        <h1>EasyMusicYT</h1>
+    </div>
+    <div id="areainput">
+        <label>Selecione a opção</label>
+        <form method="post" enctype="multipart/form-data">
+            <div id="radiobtn">
+                <input type="radio" name="selecttype" value="single">
+                <label for="single">Uma música</label>
+                <input type="radio" name="selecttype" value="lista">
+                <label for="lista">Lista de músicas(txt)</label>
+            </div>
+            <br>
+            <input type="text" name="url" id="url">
+            <br>
+            <input type="file" name="textfile" id="filedialog">
+            <br>
+            <input type="submit" value="Download" id="submit">
+        </form>
+    </div>
+</body>
+</html>
